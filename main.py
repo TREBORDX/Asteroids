@@ -1,6 +1,7 @@
 import pygame
 from constants import *
-from logger import log_state    
+from logger import log_state   
+from player import * 
 
 def main():
     print(f"Starting Asteroids with pygame version: {pygame.version.ver}")
@@ -23,6 +24,10 @@ def main():
             
 
         screen.fill("black")
+
+        player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
+
+        player.draw(screen)
 
         pygame.display.flip()
 
