@@ -17,7 +17,7 @@ class Player(CircleShape):
     
     def draw(self, screen):
         
-        return pygame.draw.polygon(screen, "White", list(self.triangle()), LINE_WIDTH)
+        pygame.draw.polygon(screen, "White", list(self.triangle()), LINE_WIDTH)
 
     def rotate(self, dt):
         temp = PLAYER_TURN_SPEED * dt
